@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style_Figma.css">
+    <script src="Script_Figma.js" defer></script>
+    <title>BOGO Offer</title>
+</head>
+
+<body>
+    <div class="container">
+
+        <h2>YAY! It’s BOGO</h2>
+
+        <!-- BOX 1 -->
+        <div class="box" onclick="openBox(1)" data-price="10">
+            <div class="box-header">
+                <div>
+                    <input type="radio" id="r1" name="units">
+                    <label><strong>1 Unit</strong></label>
+                    <span class="discount-tag">10% Off</span>
+                    <div style="font-size:13px;color:gray;margin-top:5px;">Standard Price</div>
+                </div>
+                <div>
+                    <div><strong>$10.00 USD</strong></div>
+                    <div class="old-price">$24.00 USD</div>
+                </div>
+            </div>
+
+            <div class="content" id="content1">
+                <div>
+                    <select>
+                        <option>Size</option>
+                        <option>S</option>
+                        <option>M</option>
+                        <option>L</option>
+                    </select>
+                    <select>
+                        <option>Colour</option>
+                        <option>Black</option>
+                        <option>White</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- BOX 2 -->
+        <div class="box" onclick="openBox(2)" data-price="18" id="popular-box">
+            <div class="most-popular">MOST POPULAR</div>
+
+            <div class="box-header">
+                <div>
+                    <input type="radio" id="r2" name="units">
+                    <label><strong>2 Unit</strong></label>
+                    <span class="discount-tag">20% Off</span>
+                </div>
+                <div>
+                    <div><strong>$18.00 USD</strong></div>
+                    <div class="old-price">$24.00 USD</div>
+                </div>
+            </div>
+
+            <div class="content" id="content2">
+                <div>Size & Colour</div>
+
+                <div>
+                    <select>
+                        <option>S</option>
+                        <option>M</option>
+                        <option>L</option>
+                    </select>
+                    <select>
+                        <option>Black</option>
+                        <option>White</option>
+                    </select>
+                </div>
+
+                <div>
+                    <select>
+                        <option>S</option>
+                        <option>M</option>
+                        <option>L</option>
+                    </select>
+                    <select>
+                        <option>Colour</option>
+                        <option>Black</option>
+                        <option>White</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- BOX 3 -->
+        <div class="box" onclick="openBox(3)" data-price="24">
+            <div class="box-header">
+                <div>
+                    <input type="radio" id="r3" name="units">
+                    <label><strong>3 Unit</strong></label>
+                    <span class="discount-tag">30% Off</span>
+                </div>
+                <div>
+                    <div><strong>$24.00 USD</strong></div>
+                    <div class="old-price">$24.00 USD</div>
+                </div>
+            </div>
+
+            <div class="content" id="content3">
+                <div>
+                    <select>
+                        <option>S</option>
+                        <option>M</option>
+                        <option>L</option>
+                    </select>
+                    <select>
+                        <option>Colour</option>
+                        <option>Black</option>
+                        <option>White</option>
+                    </select>
+                </div>
+
+                <div>
+                    <select>
+                        <option>S</option>
+                        <option>M</option>
+                        <option>L</option>
+                    </select>
+                    <select>
+                        <option>Colour</option>
+                        <option>Black</option>
+                        <option>White</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div style="color:#ff5e95;margin-top:-10px;">Free Delivery</div>
+
+        <div class="total-section">
+            <div>Total :</div>
+            <div>$<span id="total">18.00</span> USD</div>
+        </div>
+
+        <button class="add-btn">+ Add to Cart</button>
+
+        <div class="powered">@ Powered by Pumper</div>
+
+    </div>
+
+</body>
+
+</html>
